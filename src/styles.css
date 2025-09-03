@@ -1,0 +1,92 @@
+:root {
+  --brand: #e63946;
+  --brand-dark: #d62828;
+  --bg: #fffaf5;
+  --text: #222;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Header */
+.header-hero {
+  position: relative;
+  min-height: 280px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 3rem 1rem;
+  background:
+    linear-gradient( to bottom right, rgba(0,0,0,.45), rgba(0,0,0,.55) ),
+    url('/hero.jpg') center/cover no-repeat;
+}
+
+/* Si no tienes hero.jpg, se verá un degradado agradable */
+.header-hero.no-image {
+  background:
+    radial-gradient( circle at 30% 20%, #ffb703, transparent 60% ),
+    radial-gradient( circle at 80% 0%, #fb8500, transparent 40% ),
+    radial-gradient( circle at 40% 120%, #e63946, transparent 50% ),
+    linear-gradient( 120deg, #1d3557, #457b9d );
+}
+
+.header-hero h1 {
+  font-weight: 800;
+  letter-spacing: .5px;
+  margin-bottom: .5rem;
+}
+
+.header-hero p {
+  opacity: .95;
+  max-width: 48ch;
+  margin-inline: auto;
+}
+
+/* Card de pizza */
+.pizza-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.badge-ingredient {
+  background: #f1f3f5;
+  color: #333;
+  border: 1px solid #e9ecef;
+  margin-right: .4rem;
+  margin-bottom: .4rem;
+}
+
+/* Navbar */
+.brand-pill {
+  background: var(--brand);
+  color: #fff;
+  border-radius: 999px;
+  padding: .35rem .75rem;
+  font-weight: 700;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #eee;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.footer a {
+  color: #ffb703;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
